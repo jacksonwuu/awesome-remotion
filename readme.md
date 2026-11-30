@@ -295,6 +295,7 @@ Community templates:
 
 - [Create Videos with Code](https://prismic.io/blog/create-videos-with-code-remotion-tutorial) - A Prismic tutorial on building a video with Remotion.
 - [Remotion on Rails](https://medium.com/@viveknathani/remotion-on-rails-0852acc9595e) - Deploy Remotion on Railway.
+- [Video Studio: рендерим Reels кодом на Remotion и HyperFrames](https://pashavin.ru/blog/video-studio-remotion-hyperframes-reels) - Explains how to eliminate gaps between word-timed caption pages in a vertical Remotion video (in Russian).
 
 ## Case Studies
 

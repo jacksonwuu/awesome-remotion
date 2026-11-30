@@ -294,6 +294,7 @@ Remotion 是一个用 React 以代码方式创作视频的框架：你编写组�
 
 - [Create Videos with Code](https://prismic.io/blog/create-videos-with-code-remotion-tutorial) - Prismic 的 Remotion 视频制作教程。
 - [Remotion on Rails](https://medium.com/@viveknathani/remotion-on-rails-0852acc9595e) - 把 Remotion 部署到 Railway。
+- [Video Studio: рендерим Reels кодом на Remotion и HyperFrames](https://pashavin.ru/blog/video-studio-remotion-hyperframes-reels) - 介绍如何消除 Remotion 竖屏视频中逐词定时的字幕页之间的空档（俄语）。
 
 ## 案例研究
 
